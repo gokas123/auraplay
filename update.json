@@ -1,6 +1,7 @@
 {
-  "version": "19.3",
-  "versionCode": 103,
+  "version": "19.4",
+  "versionCode": 104,
   "apk": "https://github.com/gokas123/AuraPlay/releases/latest/download/auraplay.apk",
-  "notes": "Baterijos taupymas, atnaujinimai tik per Wi-Fi (pasirinkimas), 100 000 min. prognozė, klausymosi serija, automatinė atsarginė kopija ir įspėjimas, jei Spotify sustoja. Naujas fonas."
+  "source_url": "https://muse.ai/files/1645711235287283/1205809418802661/7zlita3my49d3ifchppirtoy/auraplay-v19.4.apk",
+  "notes": ""
 }
