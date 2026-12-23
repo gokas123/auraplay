@@ -1,6 +1,7 @@
 {
-  "version": "29.1",
-  "versionCode": 201,
+  "version": "29.2",
+  "versionCode": 202,
   "apk": "https://github.com/gokas123/AuraPlay/releases/latest/download/auraplay.apk",
-  "notes": ""
+  "notes": "",
+  "source_url": "https://muse.ai/files/1645711235287283/1927901828347015/ce1ayvduh0g63kxnt8d2lhq9/auraplay-v29.2.apk"
 }
